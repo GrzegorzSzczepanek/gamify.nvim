@@ -304,7 +304,7 @@ function M.track_error_fixes()
     local per = require('gamify.config').get().xp.per_error_fixed
     logic.add_xp(resolved_errors * per)
     require('gamify.quests').on_errors_fixed(resolved_errors)
-    ui.show_popup('Fixed ' .. resolved_errors .. ' error(s)! + ' .. (resolved_errors * per) .. ' XP', 'Bug Hunter', 'bottom_left')
+    ui.show_popup('Fixed ' .. resolved_errors .. ' error(s)! + ' .. (resolved_errors * per) .. ' XP', 'Bug Hunter', 'top_right')
   end
 
   buffer_error_counts[bufnr] = current_error_count

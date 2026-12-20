@@ -88,7 +88,7 @@ local function progress(qtype, amount)
         storage.save_data(data)
         logic.add_xp(quest.xp)
         if config.get().ui.popups then
-          ui.show_popup('Quest complete: ' .. quest.description .. ' (+' .. quest.xp .. ' XP)', 'Daily Quest', 'bottom_left')
+          ui.show_popup('Quest complete: ' .. quest.description .. ' (+' .. quest.xp .. ' XP)', 'Daily Quest', 'top_right')
         end
         -- add_xp wrote its own copy; re-read so later saves don't clobber it
         data = storage.load_data()
