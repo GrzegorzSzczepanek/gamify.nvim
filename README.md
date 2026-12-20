@@ -217,6 +217,8 @@ sandbox, so `solution` won't leak into your global environment.
 
 *(And many more... type `:Achievements` to see them all!)*
 
+Have an idea for a new achievement? Share it in [Discussions → Ideas](https://github.com/GrzegorzSzczepanek/gamify.nvim/discussions/categories/ideas).
+
 ---
 
 ## 📊 Statusline
